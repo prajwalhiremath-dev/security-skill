@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Skill"
+  short_description: "Review agent skills and plugins before installation"
+  default_prompt: "Use $security-skill to review this skill or plugin before installation and show the evidence for your verdict."
